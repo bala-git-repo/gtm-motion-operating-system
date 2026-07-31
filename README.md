@@ -19,3 +19,7 @@ npm test
 
 The site uses the Sites vinext runtime and has no database, authentication or
 external runtime data dependencies.
+
+## Public site
+
+[Open the GTM Motion Operating System](https://bala-git-repo.github.io/gtm-motion-operating-system/)

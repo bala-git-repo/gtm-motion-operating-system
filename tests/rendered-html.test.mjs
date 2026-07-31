@@ -36,7 +36,7 @@ test("server-renders the complete GTM operating map", async () => {
   assert.match(html, /The handoff is an operating contract/);
   assert.match(html, /Metrics reveal whether the motion works/);
   assert.match(html, /Evidence <span>11<\/span>/);
-  assert.match(html, /http:\/\/localhost\/og\.png/);
+  assert.match(html, /http:\/\/localhost:3000\/og\.png/);
   assert.doesNotMatch(
     html,
     /codex-preview|Your site is taking shape|react-loading-skeleton/i,
@@ -54,8 +54,8 @@ test("source keeps the eight-stage interaction and removes the preview shell", a
   assert.match(page, /IntersectionObserver/);
   assert.match(page, /data-testid="full-map"/);
   assert.match(page, /data-testid="sources-drawer"/);
-  assert.match(layout, /generateMetadata/);
-  assert.match(layout, /new URL\("\/og\.png", origin\)/);
+  assert.match(layout, /export const metadata: Metadata/);
+  assert.match(layout, /const socialImage = `\$\{siteUrl\}\$\{basePath\}\/og\.png`/);
   assert.doesNotMatch(page, /_sites-preview|SkeletonPreview/);
   assert.doesNotMatch(layout, /codex-preview|Starter Project/);
   assert.doesNotMatch(packageJson, /react-loading-skeleton/);
